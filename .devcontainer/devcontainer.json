@@ -1,0 +1,11 @@
+{
+  "name": "Hexapus",
+  "build": { "dockerfile": "../docker/Dockerfile" },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/ws,type=bind",
+  "workspaceFolder": "/ws",
+  "remoteUser": "ubuntu",
+  "containerEnv": { "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST" },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python", "charliermarsh.ruff"] }
+  }
+}
